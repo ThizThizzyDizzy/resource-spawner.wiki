@@ -1,4 +1,4 @@
-Resource Scanners scan a large area around the player to find resource nodes with `/resourcespawner scan`<br>
+Structure Scanners scan a large area around the player to find resource nodes with `/resourcespawner scan`<br>
 All scanners are run in the order they are defined in the config.
 
 ## Settings common to all scanners
@@ -36,5 +36,19 @@ Lists the exact coordinates of spawned structures in range.
 Lists the direction and/or distance to each spawned structure in range.
 
 ***
-*see individual scanner pages for config examples*
+##### Configuration
+resource scanners are optional; 
+```
+{
+    // ...
+    structure_scanners: [
+        {
+            // a structure scanner
+        }
+        {
+            // another structure scanner
+        }
+    ]
+    // ...
+}
 ```
