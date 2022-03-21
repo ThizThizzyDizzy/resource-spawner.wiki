@@ -8,7 +8,7 @@ Each cycle, each [Resource Spawner](https://github.com/ThizThizzyDizzy/resource-
 
 - If the structure limit is not met:
 - Choose a [World Provider](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/World-Provider), and use it to pick a world.
-- Choose a [https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Location-Provider](Location Provider), and use it to pick a location.
+- Choose a [Location Provider](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Location-Provider), and use it to pick a location.
 - Choose a [Spawn Provider](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Spawn-Provider), and check a set of [Conditions](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Condition).
 - If all conditions are met, use it to spawn something.
 ### [World Providers](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/World-Provider)
