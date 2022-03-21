@@ -1,5 +1,7 @@
 # Welcome to the ResourceSpawner wiki!
 
+# WIKI IS UNDER CONSTRUCTION
+
 ## What ResourceSpawner does
 
 Each cycle, each Resource Spawner will:
@@ -25,7 +27,7 @@ Triggers will reset the timer on a structure provider when a specific event happ
 ### Conditions
 Conditions check the area around a spawn for specific features before allowing it to continue.
 
-## Resource Scanners
+## [Resource Scanners](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Resource-Scanner)
 Scanners scan a large area around the player to find resource nodes with `/resourcespawner scan`<br>
 All scanners are run in order.
 
