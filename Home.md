@@ -25,6 +25,10 @@ Triggers will reset the timer on a structure provider when a specific event happ
 ### Conditions
 Conditions check the area around a spawn for specific features before allowing it to continue.
 
+## Resource Scanners
+Scanners scan a large area around the player to find resource nodes with `/resourcespawner scan`<br>
+All scanners are run in order.
+
 ## Lag-free
 All significant actions in ResourceSpawner, from scanning a large area to spawning a single entity, are limited to spend no more than a given amount of time per tick. This is configurable, in nanoseconds, for each resource spawner
 In addition, resource spawners can be set to only tick at specific intervals
