@@ -22,12 +22,14 @@ A map of display names to show. values must be Strings
 ## Coordinate Scanner
 id: `resourcespawner:coordinate`
 
-Lists the exact coordinates of spawned structures in range.
+Lists the exact coordinates of spawned structures in range.<br>
+Example message format: `Display Name (298,63,45)`
 
 ## Direction Scanner
 id: `resourcespawner:direction`
 
-Lists the direction and/or distance to each spawned structure in range.
+Lists the direction and/or distance to each spawned structure in range.<br>
+Example message format: `Display Name (24km NW)`
 
 boolean `show_distance` (Default false)<br>
 If true, this will show the distance to the resource node.
