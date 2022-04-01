@@ -1,6 +1,6 @@
 Conditions check the area around a spawn for specific features before allowing it to continue
 
-## Settings common to all conditions
+## Common settings
 
 String **`type` (Required)**<br>
 Which condition this is; should be a [namespaced ID](https://minecraft.fandom.com/wiki/Resource_location)<br>
