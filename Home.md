@@ -1,5 +1,3 @@
-# Welcome to the ResourceSpawner wiki!
-
 # WIKI IS UNDER CONSTRUCTION
 
 ## What ResourceSpawner does
