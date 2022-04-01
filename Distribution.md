@@ -12,4 +12,4 @@ Provides a random number with a gaussian distribution centered on the middle of 
 
 ***
 ## Configuration
-Distributions do not have settings; see the configuration section in [Location Provider](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Location-Provider) for where they are used
+Distributions do not have settings; see [Location Provider Configuration section](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Location-Provider#configuration) for where they are used
