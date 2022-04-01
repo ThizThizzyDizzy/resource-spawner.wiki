@@ -1,6 +1,6 @@
 World providers provide a list of worlds a resource spawner may operate in. (a random world from is chosen for each spawn)
 
-## Common Settings
+## Common settings
 String **`type` (Required)**<br>
 Which world provider this is; should be a [namespaced ID](https://minecraft.fandom.com/wiki/Resource_location)<br>
 If no namespace is provided, a default of `resourcespawner` will be assumed
