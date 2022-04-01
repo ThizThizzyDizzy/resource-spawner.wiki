@@ -1,7 +1,7 @@
 Structure Scanners scan a large area around the player to find resource nodes with `/resourcespawner scan`<br>
 All scanners are run in the order they are defined in the config.
 
-## Settings common to all scanners
+## Common settings
 
 String **`type` (Required)**<br>
 Which scanner this is; should be a [namespaced ID](https://minecraft.fandom.com/wiki/Resource_location)<br>
