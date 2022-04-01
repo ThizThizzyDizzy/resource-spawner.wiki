@@ -1,6 +1,6 @@
 Location providers provide an area a Resource Spawner may operate in, such as a cuboid, sphere, etc. Some location providers offer [Distributions](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Distribution), to allow generation bias towards certain areas
 
-## Settings common to all location providers
+## Common settings
 
 String **`type` (Required)**<br>
 Which location provider this is; should be a [namespaced ID](https://minecraft.fandom.com/wiki/Resource_location)<br>
