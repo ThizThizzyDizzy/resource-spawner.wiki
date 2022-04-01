@@ -20,13 +20,13 @@ Object **`display_names`**<br>
 A map of display names to show. values must be Strings
 
 ## Coordinate Scanner
-id: `resourcespawner:coordinate`
+`resourcespawner:coordinate`
 
 Lists the exact coordinates of spawned structures in range.<br>
 Example message format: `Display Name (298,63,45)`
 
 ## Direction Scanner
-id: `resourcespawner:direction`
+`resourcespawner:direction`
 
 Lists the direction and/or distance to each spawned structure in range.<br>
 Example message format: `Display Name (24km NW)`
@@ -49,17 +49,44 @@ If true, show_direction will also use secondary intercardinals (NNW/NNE/ENE/ESE/
 ***
 ##### Configuration
 *Structure scanners are not required*
-```
+Shown below is an example of each structure scanner
+```js
 {
-    // ...
     structure_scanners: [
         {
-            // a structure scanner
+            //namespace not required for built-in stuff
+            type: coordinate
+            //list all structures within 1km
+            min_range: 0
+            max_range: 1000
+            //only list 10 structures to avoid spamming the chat
+            max_results: 10
+            //set user friendly display names
+            display_names: {
+                iron_rock: Iron Ore Rock
+            }
         }
         {
-            // another structure scanner
+            //namespace not required for built-in stuff
+            type: direction
+            //list all structures within 1km-5km
+            min_range: 1000
+            max_range: 5000
+            //list 10 structures to avoid spamming the chat
+            max_results: 10
+            //set friendly display names
+            display_names: {
+                iron_rock: Iron Ore Rock
+                oak: Oak Tree
+            }
+            //show the distance to the structures
+            show_distance: true
+            use_distance_prefixes: true
+            //show the direction without secondary intercardinals
+            show_direction: true
+            use_intercardinals: true
+            use_secondary_intercardinals: false
         }
     ]
-    // ...
 }
 ```
