@@ -1,5 +1,3 @@
-# WIKI IS UNDER CONSTRUCTION
-
 ## What ResourceSpawner does
 
 Each cycle, each [Resource Spawner](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Resource-Spawner) will:
