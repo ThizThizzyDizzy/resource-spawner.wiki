@@ -1,8 +1,6 @@
-# UNDER CONSTRUCTION
-
 Spawn providers spawn something at the given location, such as a structure or entity
 
-## Common esttings
+## Common settings
 
 String **`type` (Required)**<br>
 Which spawn provider this is; should be a [namespaced ID](https://minecraft.fandom.com/wiki/Resource_location)<br>
@@ -53,107 +51,75 @@ Each Decay trigger has these common settings
 int **`delay` (Required)**<br>
 The value to reset the decay timer to. This cannot decrease the time
 
-<summary><b>WorldEdit Schematic</b></summary>
+## WorldEdit Schematic
+`resourcespawner:we_schematic`
 
-id: `resourcespawner:we_schematic`
-
-(Requires [WorldEdit](https://dev.bukkit.org/projects/worldedit))
-
-Provides a structure from a schematic readable by WorldEdit
-
+(Requires [WorldEdit](https://dev.bukkit.org/projects/worldedit))<br>
+Provides a structure from a schematic readable by WorldEdit<br>
 The structure will always spawn with the center of the structure at the spawn location.
 
-##### Settings
-
-String **`file` (Required)**
-
+String **`file` (Required)**<br>
 The path to the schematic file, from the ResourceSpawner folder (a value of `folder/file.schem` would point to the file `.../plugins/ResourceSpawner/folder/file.schem`)
 
-##### Example
-
-```
-{
-    //namespace not required for built-in stuff
-    type: we_schematic
-    name: wow_so_cool
-    weight: 1
-    //schematic file
-    file: some/interesting/subfolder/cool_structure.schem
-    conditions: [
-        {
-            //a condition
-        }
-        {
-            //another condition
-        }
-    ]
-    //build from center, namespace not required for built-in stuff
-    build_order: from_center
-    replace: [
-        //replace only air and cave air
-        air
-        cave_air
-    ]
-    decay: {
-        //decay in random order, namespace not required for built-in stuff
-        decay_order: random
-        //decay after 1 hour (72000 ticks)
-        delay: 72000
-        reset_triggers: [
-            {
-                //trigger definition and settings go here
-
-                //reset to 10 minutes
-                delay: 12000 
-                conditions: [
-                    {
-                        //a condition
-                    }
-                    {
-                        //another condition
-                    }
-                ]
-            }
-        ]
-        //leave air behind when decaying
-        decay_to: air
-    }
-}
-```
-</details>
-
-#### List of Other spawn providers
-
-<details>
-<summary><b>Entity</b></summary>
-
-id: `resourcespawner:entity`
+## Entity
+`resourcespawner:entity`
 
 Spawns a single entity of the given type
 
-##### Settings
-
-String **`entity` (Required)**
-
+String **`entity` (Required)**<br>
 The entity type to spawn
 
 ##### Example
 
-```
+```js
 {
-    //namespace not required for built-in stuff
-    type: entity
-    weight: 1
-    //spawn a sheep
-    entity: minecraft:sheep
-    conditions: [
+    resource_spawners: [
         {
-            //a condition
-        }
-        {
-            //another condition
+            spawn_providers: [
+                {
+                    //namespace not required for built-in stuff
+                    type: entity
+                    weight: 1
+                    //spawn a sheep
+                    entity: minecraft:sheep
+                    conditions: [
+                    ]
+                }
+                {
+                    //namespace not required for built-in stuff
+                    type: we_schematic
+                    name: wow_so_cool
+                    weight: 1
+                    //schematic file
+                    file: some/interesting/subfolder/cool_structure.schem
+                    conditions: [
+                    ]
+                    //build from center, namespace not required for built-in stuff
+                    build_order: from_center
+                    replace: [
+                        //replace only air and cave air
+                        air
+                        cave_air
+                    ]
+                    decay: {
+                        //decay in random order, namespace not required for built-in stuff
+                        decay_order: random
+                        //decay after 1 hour (72000 ticks)
+                        delay: 72000
+                        reset_triggers: [
+                            {
+                                //specific trigger settings ommitted; see Triggers page
+
+                                //reset to 10 minutes
+                                delay: 12000 
+                            }
+                        ]
+                        //leave air behind when decaying
+                        decay_to: air
+                    }
+                }
+            ]
         }
     ]
 }
 ```
-</details>
