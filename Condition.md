@@ -31,6 +31,9 @@ The minimum percentage of blocks that must be present (where 100.0 is 100%) If f
 double **`max_percent`**<br>
 The maximum percentage of blocks that must be present (where 100.0 is 100%) If more than this percentage of the total area are the given blocks, the condition will fail
 
+boolean **`preload_chunks`** (Default false)<br>
+This will load chunks before spawning a structure (and unload them afterwards)
+
 ## Cube WorldGuard Region
 `resourcespawner:cube_wg_region`
 
