@@ -28,7 +28,7 @@ Each entry must be a string, which can match a block name or block tag (ex. #min
 **`rotation`**<br> (Default 0)
 This is the Y rotation of the spawned structure; should be an integer multiple of 90 or the string `"random"`
 
-boolean **`preload_chunks`** (Default false)
+boolean **`preload_chunks`** (Default false)<br>
 This will load chunks before spawning a structure (and unload them afterwards)
 
 Object **`decay`**<br>
