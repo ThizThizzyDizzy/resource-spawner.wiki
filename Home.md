@@ -26,6 +26,57 @@ Structure Providers allow you to schedule the structure to decay after a given a
 **[Structure Scanners](https://github.com/ThizThizzyDizzy/resource-spawner/wiki/Structure-Scanner)** scan a large area around the player to find resource nodes with `/resourcespawner scan`<br>
 All scanners are run in order.
 
+## Commands
+
+### `/resourcespawner help`
+**Permission: resourcespawner.help**
+
+Shows the ResourceSpawner command syntax
+### `/resourcespawner scan`
+**Permission: resourcespawner.scan**
+
+Runs all Resource Scanners defined in the config
+### `/resourcespawner debug [on|off]`
+**Permission: resourcespawner.debug**
+
+Enables or disables debug mode (sends TONS of info to the console)
+### `/resourcespawner pause`
+**Permission: resourcespawner.pause**
+
+Pauses all resource spawners, preventing them from starting new tasks. (Pending tasks, such as a spawning structure, will still finish)
+### `/resourcespawner resume`
+**Permission: resourcespawner.resume**
+
+Resumes resource spawners, allowing them to start tasks again
+### `/resourcespawner tasks list`
+**Permission: resourcespawner.tasks.list**
+
+Lists all tasks currently active or pending for each resource spawner
+### `/resourcespawner tasks monitor`
+**Permission: resourcespawner.tasks.monitor**
+
+Monitors tasks for all resource spawners; This will tell you when tasks finish, as well as when they take too long on a single step
+### `/resourcespawner tasks finish-all`
+**Permission: resourcespawner.tasks.finish**
+
+Finishes all active or pending tasks for all resource spawners. **THIS WILL BIND THE SERVER UNTIL IT IS FINISHED**
+### `/resourcespawner tasks cancel-all`
+**Permission: resourcespawner.tasks.cancel**
+
+Cancels all active or pending tasks for all resource spawners. **THIS MAY LEAVE DEBRIS FROM PARTIALLY SPAWNED STRUCTURES THAT WILL NOT DECAY**
+### `/resourcespawner structures list`
+**Permission: resourcespawner.structures.list**
+
+Lists all spawned structures for all resource spawners
+### `/resourcespawner structures decay`
+**Permission: resourcespawner.structures.decay**
+
+Starts decay for the nearest spawned structure
+### `/resourcespawner structures decay-all`
+**Permission: resourcespawner.structures.decay**
+
+Starts decay for all structures for all resource spawners
+
 ## Plugin API
 
 Plugins can register new World Providers, Location Providers, Spawn Providers, Conditions, Structure Sorters, Triggers, Distributions, and Structure Scanners by listening for the [`ResourceSpawnerInitializationEvent`](https://github.com/ThizThizzyDizzy/resource-spawner/blob/master/src/com/thizthizzydizzy/resourcespawner/ResourceSpawnerInitilizationEvent.java) and using its `register` methods.
