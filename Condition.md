@@ -9,6 +9,8 @@ If no namespace is provided, a default of `resourcespawner` will be assumed
 ## Cube Fill
 `resourcespawner:cube_fill`
 
+**WARNING: Using this with a large radius may cause a significant amount of lag from loading and unloading chunks!**
+
 Checks the block types in a cube centered on the spawn location
 
 int **`radius`** (Default 0)<br>
@@ -32,7 +34,7 @@ double **`max_percent`**<br>
 The maximum percentage of blocks that must be present (where 100.0 is 100%) If more than this percentage of the total area are the given blocks, the condition will fail
 
 boolean **`preload_chunks`** (Default false)<br>
-This will load chunks before spawning a structure (and unload them afterwards)
+This will load chunks before checking the condition (and unload them afterwards)
 
 ## Cube WorldGuard Region
 `resourcespawner:cube_wg_region`
